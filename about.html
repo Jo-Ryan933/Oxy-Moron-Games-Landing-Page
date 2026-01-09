@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Oxy Moron Games</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">Oxy Moron Games</a></h1>
+            <button class="cta-button" id="headerNotifyBtn">Notify Me!</button>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">About Oxy Moron Games</h1>
+            <p style="color: #1A5A1E; font-size: 1.2rem; text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);">
+                More information coming soon!
+            </p>
+        </div>
+    </section>
+
+    <!-- Email Notification Modal -->
+    <div class="modal" id="notifyModal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <h2>Get Notified When We Launch!</h2>
+            <p>Enter your email address and we'll let you know as soon as our full website is ready.</p>
+            <form id="notifyForm" action="https://formspree.io/f/mzdznnqw" method="POST">
+                <input type="email" id="emailInput" name="email" placeholder="Enter your email address" required>
+                <button type="submit" class="form-submit-button">Notify Me!</button>
+            </form>
+            <div id="formMessage"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="copyright">&copy; 2026 Oxy Moron Games. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="tel:0434283662" class="footer-link">Contact: 0434 283 662</a>
+                    <a href="https://www.facebook.com/oxymorongames" target="_blank" rel="noopener noreferrer" class="footer-link">Facebook</a>
+                    <a href="about.html" class="footer-link">About</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
